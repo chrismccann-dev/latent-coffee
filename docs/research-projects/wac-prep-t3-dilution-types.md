@@ -522,3 +522,56 @@ See § Friction above (F-1 through F-6). Headlines for the retro: the recording 
 ### TERMINATION DECLARATION
 
 **This Research Assistant session is TERMINATED as of this brief.** Execution is complete (5 brews, sittings 1, 2, 4, 5, 6; sitting 3 parked). No substrate edits were made: no registry files, no cluster docs, no ADRs, no roadmap, no freezer-stock, no MCP writes, no `push_brew`, no PR, no merge. The only commits are archive-persist commits of this protocol doc on the session branch. Substrate integration belongs to the compile/Execution session, working from § Substrate edit specifications. This session takes no further action.
+
+---
+
+## ADDENDUM - whole-cup own-tail (T3-AI-16)
+
+**Date:** 2026-11-30 · **Status:** lived-recipe check, NOT blind, single cup, no comparison · **Legality of the second pass remains OPEN** - every line below inherits that tag.
+
+**Purpose:** first full 150 g version of the sitting-5 own-tail construction (which only ever ran as half/third-cup splits against a concentrate). Closes audit item T3-AI-16.
+
+### Recipe as run (operator-confirmed deviation from the staged brief)
+
+- Coffee: Picolot S203 Agricola Geisha natural, office freezer, 20.0 g dose (50 g was on hand pre-brew; ~30 g / 1 dose + 10 g remains frozen). Plain PA tap, no Apax anywhere.
+- Concentrate: Original inverted · dry paper filter · EG-1 7.0 · 110 g at 89°C one pour · 2 saturation stirs · steep to 1:00 · cap + flip · slow press to first hiss · ~2:00. Pressed into serving vessel on scale.
+- Second pass: **full-chamber** (operator-confirmed Track 3 handling, superseding the brief's 36 g spec) - ~100 g+ of 89°C water through the spent bed on the same filter, no soak, pressed at natural pace, ALL collected in a separate tared cup, then dosed from that cup.
+- Assembly: second-pass liquid poured from the collected cup into the serving vessel to exactly 150 g. **No room-water top-up** (deviation 2 from the brief - the second-pass liquid was the entire dilution).
+
+### Numbers
+
+| Measure | Value |
+|---|---|
+| Concentrate at press stop | **85.1 g** (prediction 84-88 g: HIT) |
+| Second-pass liquid collected | **123 g** |
+| Second-pass liquid added to cup | **70 g** (remainder discarded) |
+| Final cup weight | 150 g |
+| Final cup TDS (cooled vial, blank first) | **1.38%** / second read **1.35%** (prediction 1.25-1.35%: top edge / marginal) |
+| Second-pass liquid TDS (cooled) | **0.45%** |
+| Back-solved concentrate TDS | ~2.04% (consistent with track range 2.01-2.31%; no direct vial drawn) |
+
+### Ratio finding (the headline)
+
+Track 3 sitting 5 used second-pass liquid at **~41% of concentrate weight** (12 g on 29.3 g) plus room water. This cup ran **82%** (70 g on 85.1 g) with no room leg - roughly double the proportion. Operator caught it mid-brew, before the math was checked.
+
+Strength did NOT suffer: the 0.45% tail is far from plain water, so the cup landed at ~1.37% where plain-water dilution to 150 g would have given ~1.16%. The initial "over-diluted, muddled" hot read was temperature + tail character, not weak TDS.
+
+**Corrected whole-cup shape (untested):** the 40% rule alone gives ~85 + 34 ≈ 119 g, UNDER the 150 g floor. The legal whole-cup construction is three components: concentrate (~85 g) + second-pass liquid at ~40% of concentrate (~34 g) + room-water top-up to 150 g (~31 g). This is, in effect, the original staged brief (36 g + room top-up) - the deviation dropped the room leg and that is what overshot the ratio. Record as the next-brew recipe; one dose remains.
+
+### Tastes (not blind, single cup)
+
+- **Hot (at assembly - hotter than any Track 3 cup; no room component, no bench delay):** aroma fruity/sweet/bright. Pleasant acidity, some sweetness, very low bitterness, thin texture. Serve: no.
+- **Hot-warm (~4 min):** still bright/sweet/tart; muddiness creeping into the finish. Serve: no.
+- **Cool (significant cooling):** bright fruit, tart - cherry / raspberry / cranberry, "almost like a cranberry tart pie." Thin, very tea-like ("pour-over tea-like"). No muddled finish. Operator likes the direction.
+- **Overall judge line (operator, verbatim intent):** "This is good. Very bright, very tart, very sweet. It is thin, very tea-like, but that's what I was going for - it would really stand out against the thicker AeroPress cups most people are known for, and gives a different taste quality versus just adding more plain water. I think I need to mess with the mineral concentrates to get it just right. A pretty interesting direction."
+
+### Notes + flags
+
+- **Temperature gradient dominates this cup** - the all-hot assembly needed real cooling time before it read well. Consistent with the track-wide room-at-judge-time finding; the three-component shape above restores the cooling room leg.
+- **Mineral flag:** operator floated mineral-concentrate tuning. The 150 g compulsory cup is **coffee + water only, no minerals added to the cup** (§ rules). Any mineral work is kettle-side water design, not cup dosing - route to a water-side exploration, not this track.
+- **H-tail status unchanged:** this run is consistent with the operator's H-tail lean (own-tail preferred, distinct character) but is not blind and not matched - it adds a lived-recipe data point, not a verdict. Legality still OPEN; the ruling email (T3-AI-14) remains the gate.
+- Prediction scorecard: concentrate HIT; TDS band marginal-high; Assistant's mid-brew revised guess of 1.05-1.15% was WRONG (ignored the tail's own solubles).
+
+### TERMINATION
+
+This Research Assistant session is TERMINATED with this addendum. One brew executed; no substrate edits, no `push_brew`, no PR, no merge. Only write: this section, committed and pushed to the session branch.
