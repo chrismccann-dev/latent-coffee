@@ -54,7 +54,7 @@
 > - Moonwake — Finca Anaya Sergio Aranda Gomez Cinnamon Sugarcane Tabi — 11+, as of 2026-10-07 (1 vial used in the office brew) · [brew](https://www.latentcoffee.com/brews/bc003865-eb58-4d88-a356-47cf16276e06)
 > - Moonwake — La Dinastia Wilder Lazo Lemongrass Yellow Honey Gesha — 0, as of 2026-10-20 (RP10 T2 consumed all 8) (optimized brew locked 2026-09-24, [brew 23b48be7](https://www.latentcoffee.com/brews/23b48be7-064b-4e47-9440-029e105b0cb3); RP9 Track 3 control)
 > - Picolot — S201 Overture: Tower (Elida Estate Torre Gesha Natural DRD) — 12 (added 2026-09-11, net new, no brews)
-> - Picolot — S203 Agricola Geisha 36-hr CF Ox Natural — 50 g remaining, as of 2026-11-30 (RP10 T3 close; operator to confirm vial state) · [brew](https://www.latentcoffee.com/brews/87689687-90d8-41cd-8f82-7f802e1075f0) · reserved as RP10 research control
+> - Picolot — S203 Agricola Geisha 36-hr CF Ox Natural — 30 g remaining (1 dose + 10 g), as of 2026-11-30 (RP10 T3 addendum) · [brew](https://www.latentcoffee.com/brews/87689687-90d8-41cd-8f82-7f802e1075f0) · reserved as RP10 research control
 > - MAME — La Palma y El Tucán Geisha Natural (Brian Quan Comp Expression) — 4 (added 2026-09-11, net new, no brews)
 > - MAME — Janson Lot 1035 Geisha Anaerobic (Brian Quan Comp Expression) — 4 (added 2026-09-11, net new, no brews)
 > - MAME — Abu Lot 3345 Geisha Natural (Brian Quan Comp Expression) — 4 (added 2026-09-11, net new, no brews)
@@ -937,7 +937,7 @@
 ## Picolot — S203 Agricola Geisha 36-hr CF Ox Natural
 **Country:** Panama · **Region/Farm:** Boquete hills / Agricola Geisha · **Producer:** Manuel Barsallo (farm of Gonzalo & Yrma Palenzuela)
 **Variety:** Geisha · **Process:** Natural (36hr cold oxidation, 29-day dry) · **Elevation:** — (Boquete hills, bajareque mist path)
-**Agtron:** pending (frozen unmeasured — no CM-200 at office) · **Status:** Frozen (15g doses) · **Location:** Office (10 vials counted at RP10 T3 Step 0; 5 brews x 20 g used; 50 g remains as of 2026-11-30 (RP10 T3 close; operator to confirm vial state); remainder reserved for the RP10 research track)
+**Agtron:** pending (frozen unmeasured — no CM-200 at office) · **Status:** Frozen (15g doses) · **Location:** Office (10 vials counted at RP10 T3 Step 0; 5 brews x 20 g used; 30 g remains (1 dose + 10 g) as of 2026-11-30 (RP10 T3 addendum); remainder reserved for the RP10 research track)
 **Brew:** [87689687](https://www.latentcoffee.com/brews/87689687-90d8-41cd-8f82-7f802e1075f0) — Latent house style exactly (0 → 5 → 5 → 6 at end), 6.5 / 93°C / 45 s bloom, locked at 2 cups as the RP10 Track 3 control
 **URL:** https://picolot.shop/products/s203-agricola-geisha-ox-natural
 **Notes:** 2025 Best of Panama award winner (3rd place, second year of production). Harvested at 15 Brix; shade-grown under plantain + avocado. 5 kg green lot. Notes: peach, white grape, kiwi, juicy, cold eucalyptus line.
