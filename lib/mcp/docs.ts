@@ -864,6 +864,13 @@ const DOC_CATALOG: CatalogDoc[] = [
     title: 'Roasting Historian — learnings / Fazenda Um Wush Wush Natural 2026',
     description: 'Closed-lot learnings deep-dive for Fazenda Um Wush Wush Natural Dark Room Dried (BRA-FAZENDAUM-WUSHWUSH-NAT-2026, closed 2026-08-10, reference roast Batch 220 / V3A FC-onset). Fixed-FC constraint confirmed 3-for-3 across V-sets (~205C regardless of profile shape; peak inlet moves FC time only); resolved via FC-onset anchoring (bean-temp auto-drop 1C above FC, 4s dev); development is color-driven not dev-time-driven; Wush Wush varietal fingerprint (mandarin + prune + cacao-as-fruit, NO Gesha-adjacent florals - the Finca Deborah floral-practice premise did not materialize); WB-to-Ground sign inversion as light-end quirk not kill signal; carry-forward source for the deferred Finca Deborah V1.',
   },
+  // ----- judging (judge-side knowledge, distinct from competitor-side WBC clusters) -----
+  {
+    uri: 'docs://judging/us-barista-2027.md',
+    title: 'US Barista Championship Judging - 2027 Season',
+    description:
+      "Judge-side knowledge capture from Chris's 2027 US Barista Qualifiers West sensory-judging seat (non-scoring; invited to US Nationals January 2027). Covers the WBC Sensory Scoresheet (/154) section-by-section with weights + evaluation scales, the three-column note layout (competitor's words / ASB-WTF shorthand experience capture / deliberation long-form), the world-benchmark 0-6 anchor ladder, accuracy-vs-experience disentanglement, WIP (Well Explained, Introduced, Prepared) as the biggest point-bleeder, calibration-day mechanics, and judge's-eye takeaways for competing (talk-time misallocation vs the sheet; specific-but-broad descriptor strategy). Re-read before Nationals.",
+  },
 ]
 
 // "Use when..." descriptions for the programmatically-registered taxonomy +
