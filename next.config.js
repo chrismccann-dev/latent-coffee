@@ -40,6 +40,7 @@ const nextConfig = {
         './docs/features/*.md',
         './docs/reference/*.md',
         './docs/grilling-flagged-ambiguities.md',
+        './docs/judging/*.md',
         './docs/skills/**/*.md',
       ],
       // The 4 synthesize routes load lib/synthesis/humanizer-skill.md at
