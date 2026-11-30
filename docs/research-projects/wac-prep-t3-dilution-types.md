@@ -376,7 +376,7 @@ No push_brew · no clock enforcement · no concentrate changes (ratio, grind, te
 
 **Date:** 2026-11-30
 **Session role:** execution + handoff brief production (no substrate edits)
-**Archive location:** branch `claude/wac-prep-t3-dilution-types-3740d6` @ `__ARCHIVE_SHA__`, pushed to origin (the compile session fetches/branches from here - the archive doc is committed; substrate is NOT; not merged to main). See [`role-discipline.md` § Archive persistence](docs/skills/research-coordinator/cluster/role-discipline.md).
+**Archive location:** branch `claude/wac-prep-t3-dilution-types-3740d6` @ `2457766b`, pushed to origin (the compile session fetches/branches from here - the archive doc is committed; substrate is NOT; not merged to main). See [`role-discipline.md` § Archive persistence](docs/skills/research-coordinator/cluster/role-discipline.md).
 **Methodology verdict:** MIXED - one hypothesis reproduced strongly (H-tail), one reframed by the operator into a different variable (H-temp → service-to-sip delay), one not run (H-staged), and the protocol's recording sheet + staged-read structure only partly survived the office bench.
 
 This brief is self-contained. The Coordinator uses it to update the RP10 roadmap and scope Track 4; the Execution session uses § Substrate edit specifications only. Raw per-brew detail is in § SESSION RECORD above; this brief carries the tables needed to re-derive every claim.
