@@ -341,3 +341,184 @@ No push_brew · no clock enforcement · no concentrate changes (ratio, grind, te
 **T3-AI-9 resolved** (preference holds near T*; exact T* not hit - cups read 0.09-0.21 over). **T3-AI-10 open** (bed-pass liquid never weighed or read directly; 0.37% stays a derived figure). **T3-AI-13 (new):** post-hoc cup reads ran over arithmetic in sittings 1 and 4 (+0.12, +0.15 mean) and on target in sitting 2 (+0.02). Vial temperature at read is the suspect; T* "1.26" should be treated as ±0.1 until cups are read at a controlled temperature.
 
 **Sitting 4 CLOSED 2026-11-10.** Coffee remaining: 70 g (3 doses + 10 g).
+
+---
+
+### Sitting 6 - Buffer: three-way own-tail dose (brew 5) - **legality OPEN** - 2026-11-30
+
+**Recap (sitting-recap rule):** Concentrate unchanged: 20 g · EG-1 7.0 (CremaLoop) · 89°C PA tap · Original inverted · dry paper · 110 g one pour · 2 saturation stirs · steep 1:00 · cap+flip · slow press to first hiss · ~2:00. **T\* = 1.26% (±0.1, T3-AI-13).** Formula per cup: total_g = (conc_g × TDS_conc + tail solids) / 1.26. State: 4 brews done, 70 g on hand (3 doses + 10 g). H-floor PASS · H-temp SPLIT by stage, delay-conditional, parked · H-staged NOT RUN · **H-tail REPRODUCED 2 of 2 blind** (brews 3 + 4; preferred cup was the weaker one in brew 4). Sealed H-temp scored ✔ both. **Rationale (logged before brewing, operator-originated 2026-11-05):** the brew-3 on-the-fly blend suggested a PARTIAL tail keeps the plain cup's acidity and the tail cup's body. This sitting: ONE concentrate split in THREE by weight. One 18 g pass of 89°C water through the spent bed, caught in a spare cup, then divided 12 g / 6 g. Cup A (plain): 12 g of 89°C straight. Cup B (full tail): 12 g of bed-pass liquid. Cup C (half tail): 6 g bed-pass + 6 g of 89°C straight. Each then room water per the table. Hot grams equal across cups → temperature matched. Blind three-way: rank 1-2-3 at first read and again cooler; reveal; TDS all three at the end. One-sweep procedure: one concentrate read → one table → pour all.
+**Brew 5 pre-pour:** concentrate **87.8 g** at **1.92%** (cooled) - lowest of the track (2.01 / 2.11 / 2.31 / 2.03 / 1.92). Thirds 29.27 g, 0.562 g solids each. **Table issued in one message:** A (plain) 12 g 89°C straight + **3.3 g room** → 44.6 g. B (full tail) 12 g bed-pass + **6.8 g room** → 48.1 g. C (half tail) 6 g bed-pass + 6 g 89°C straight + **5.1 g room** → 46.4 g. Tail carried at the derived 0.37%. One 18 g bed pass, divided 12 / 6.
+**Brew 5 reads (sitting 6, three-way, legality OPEN):**
+- Poured per table (split weights and bed-pass yield not reported). Blind three-way, coded Left / Middle / Right ✔ (operator briefly called them A/B/C by position before switching to L/M/R; position labels below are L/M/R only).
+- First pass (warm): Left - sweet, bright, juicy, fruity, some acidity, low bitterness, "I like this one." Middle - sharper acidity, "a little less pleasant." Right - "really juicy."
+- Second pass (cooler): Left - bright, sweet, fruity, "balance of everything"; guessed half tail. Middle - bright with "a little flatness"; guessed plain. Right - "the brightest and sweetest"; guessed full tail.
+- **Ranking (both passes consistent): 1st RIGHT · 2nd LEFT · 3rd MIDDLE.** Operator's framing: Right "definitely stands out the most" in a competition setting; Left "better as a normal drinking one."
+- Reveal: **Left = A (plain) · Middle = C (half tail) · Right = B (full tail).** Guesses: 1 of 3 correct (full tail identified; plain and half-tail swapped).
+- **Result: FULL TAIL 1st, PLAIN 2nd, HALF TAIL 3rd.** The partial-tail lead (T3-AI-11) is NOT supported: the half dose did not combine the two characters, it ranked last and read flat/sharp. Full tail wins a third blind sitting. Plain did better than the operator expected ("did as well as I thought it would" - noted as a closer margin than brews 3-4).
+- Post-hoc TDS: pending.
+- Post-hoc TDS: Left / A (plain) **1.22%** · Middle / C (half tail) **1.24%** · Right / B (full tail) **1.33%**. Target 1.26% on all three; mean 1.26%. Best T\* landing of the track. B reads +0.11 over A: the bed-pass liquid carried more solids than the 0.37% assumed (back-solve ≈ 0.6% on this brew; derived range across brews 3 and 5 ≈ 0.4-0.6%). **Caveat:** in this sitting the winning cup was also the strongest by 0.1. Brew 4 is the control against a pure strength reading (there the tail cup was weaker by 0.12 and still won).
+
+**Sitting 6 verdict:** full tail > plain > half tail, blind, consistent across warm and cooler passes. Partial-tail lead closed negative. **Sitting 6 CLOSED 2026-11-30.** Coffee remaining: 50 g (2 doses + 10 g), unspent.
+
+**TRACK EXIT CHECK:** sittings 1, 2, 4, 5, 6 complete · sitting 3 consciously parked before brewing (operator-called, reason logged, Coordinator to ratify - the exit condition "sittings 1-4 complete" is met only with that ratification) · H-floor PASS · H-temp SPLIT by stage (delay-conditional) · H-staged NOT RUN · H-tail SUPPORTED 3 of 3 blind · sealed H-temp prediction scored (both ✔) · handoff brief below.
+
+### Friction (process-side, running list)
+- F-1: Assistant asked for ~7 numbers per brew; operator reliably supplied 2-3 (concentrate weight, TDS, picks). Grind time, press timing, vial remainders, half weights and bed-pass yield went unreported on most brews. The recording sheet is longer than the office bench tolerates.
+- F-2: a blind shuffle is meaningless when the variable is temperature; the protocol's "partly blind" framing understated it.
+- F-3: read → compute → pour → read loops stall a split sitting. One concentrate read, one complete table, one sweep fixed it from brew 4.
+- F-4: a two-step pour plan relayed as prose lost its second step on both halves (brew 3). A table with one row per cup did not fail once.
+- F-5: three-week gap before sitting 6; the sitting-recap rule plus a from-scratch procedure restate carried it without error.
+- F-6: operator added a "warm" stage and later collapsed stages into "warm then cooler"; the two-stage read structure (judge-time / cool) did not survive contact when cups had already cooled before tasting began.
+
+---
+
+## HANDOFF BRIEF FOR COMPILE SESSION (RP10 Track 3 - Dilution Types on the Concentrate - Close-Out)
+
+**Date:** 2026-11-30
+**Session role:** execution + handoff brief production (no substrate edits)
+**Archive location:** branch `claude/wac-prep-t3-dilution-types-3740d6` @ `__ARCHIVE_SHA__`, pushed to origin (the compile session fetches/branches from here - the archive doc is committed; substrate is NOT; not merged to main). See [`role-discipline.md` § Archive persistence](docs/skills/research-coordinator/cluster/role-discipline.md).
+**Methodology verdict:** MIXED - one hypothesis reproduced strongly (H-tail), one reframed by the operator into a different variable (H-temp → service-to-sip delay), one not run (H-staged), and the protocol's recording sheet + staged-read structure only partly survived the office bench.
+
+This brief is self-contained. The Coordinator uses it to update the RP10 roadmap and scope Track 4; the Execution session uses § Substrate edit specifications only. Raw per-brew detail is in § SESSION RECORD above; this brief carries the tables needed to re-derive every claim.
+
+### TL;DR
+
+- **The floor-legal cup works.** Concentrate bypassed to 150 g read coherent, not thin; best warm, flattens cool. **T\* = 1.26% (±0.1).**
+- **Second pass through the spent bed beat plain-water bypass blind, 3 sittings of 3** (two 2-way, one 3-way), at ~1.7% and near T\*. In the cleanest control the preferred cup was the WEAKER one. Operator identified the tail cup blind every time. **Legality is still OPEN.**
+- **A half dose of tail is worse than none.** Three-way rank: full tail > plain > half tail.
+- **Bypass temperature is a proxy for service-to-sip delay.** Room wins at first sip, hot wins after 3-5 min. Operator's reframe; unanswerable until the Mexico City observation (2026-12-06).
+- **H-staged not run** - parked by the operator as delay-conditional; needs Coordinator ratification.
+- Sealed H-temp prediction: Assistant ROOM ✔, operator ROOM ✔ (first-sip definition).
+- 5 brews used, 50 g (2 doses + 10 g) of the Agricola left.
+
+### Execution summary
+
+5 brews across 4 office days (2026-11-02, -04, -05 ×1, -10, -30): sitting 1 (legal cup), sitting 2 (hot vs room split), sitting 5 run third (own-tail), sitting 4 (own-tail replicate at T\*), sitting 6 (three-way tail dose). Sitting 3 was parked before brewing. Deviations: sitting order changed by the operator; sitting 2 not blind and halves unweighed; sitting 5 (brew 3) missed its room-water step so cups sat at ~1.7%; staged reads (judge-time / cool) collapsed to "warm / cooler" from brew 3; grind time waived for the track; the bed-pass liquid was never weighed or read directly. Step 0 found 10 vials (150 g), not the 8 scoped. From brew 4 the sitting ran as "one concentrate read → one complete water table → one sweep," which removed all pour errors.
+
+### Equipment / conditions
+
+| Item | Value |
+|---|---|
+| Coffee | Picolot S203 Agricola Geisha 36-hr CF Ox Natural, 15 g vials, 20.0 g scale-built doses |
+| Brewer | AeroPress Original, inverted, dry paper micro-filter |
+| Grinder | EG-1 at 7.0, fed through a CremaLoop Slow Feeder Pro (single-bean feed) |
+| Water | Plain PA tap, brew and bypass. No Apax. 89°C kettle; room-temperature vessel |
+| Concentrate | 20 g / 110 g one pour · 2 saturation stirs · steep 1:00 · flip · slow press to first hiss · ~2:00-2:05 |
+| TDS | VST LAB III, blank 0.00 at every sitting; concentrate vial cooled in a water bath |
+| Thermometer | None (office-lane charter). Operator states his best window is 50-55°C by experience |
+
+### Per-brew raw data
+
+| Brew | Sitting | Date | Conc g | Conc TDS | Cups (condition → water) | Cup TDS | Blind | Result |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 legal cup | 11-02 | 85.2 | 2.01 | whole + 64.9 g 89°C → 150.06 g | 1.26 (= T\*; arithmetic 1.14) | n/a | Coherent. Hot: muddled. Warm: juicy, apricot/kiwi/peach, finish a bit flat (preferred). Cool: flatter |
+| 2 | 2 temperature | 11-04 | 88 | 2.11 | halves unweighed; each + 29.7 g, hot vs room | hot 1.34 · room 1.22 | NO | First sip: ROOM. After 3-5 min: HOT |
+| 3 | 5 own-tail | 11-05 | 87.1 | 2.31 | 42.4 g + 18.1 g hot straight · 42.9 g + 18.0 g hot through bed. Room step MISSED | plain 1.65 · tail 1.74 | yes | TAIL (fuller, juicier, rounder; plain brighter but hollow). Both IDs correct |
+| 4 | 4 replicate | 11-10 | 83.6 | 2.03 | 41.8 g + 18 hot + 7.5 room · 41.8 g + 18 through bed + 12.8 room | plain 1.47 · tail 1.35 | yes | TAIL at both reads (syrupy, candy-like, more body). Both IDs correct |
+| 5 | 6 three-way | 11-30 | 87.8 | 1.92 | 29.3 g each: A 12 hot + 3.3 room · B 12 bed-pass + 6.8 room · C 6 bed-pass + 6 hot + 5.1 room | A 1.22 · C 1.24 · B 1.33 | yes | B full tail > A plain > C half tail. 1 of 3 IDs correct (B) |
+
+Press 1:00 → ~2:00-2:05 every brew (timed once: 65 s). Concentrate range 83.6-88 g at 1.92-2.31%.
+
+### Analysis
+
+- **T\*.** Measured 1.26% on the legal cup against 1.14% arithmetic. Later cups diluted to 1.26 by formula read 1.28 (brew 2 mean), 1.41 (brew 4 mean), 1.26 (brew 5 mean). Cup-vial temperature at read is the suspected source of the +0.1 excursions. Treat T\* as 1.26 ±0.1. Dissolved solids per concentrate: 1.69-2.01 g.
+- **Own-tail.** Three blind sittings, tail first in all three. Strength direction varied: tail stronger by 0.09 (brew 3), weaker by 0.12 (brew 4), stronger by 0.11 (brew 5). Preference did not track strength. Character was stable across sittings: tail = fuller, juicier, rounder, syrupy, less acidity; plain = brighter, more acidic, hollow/flat finish.
+- **Bed-pass liquid.** 18 g of 89°C water through the spent bed carries roughly 0.4-0.6% TDS (back-solved from cup deltas in brews 3 and 5; never read directly). That is ~0.07-0.11 g of solids, about 4-6% of the cup's total.
+- **Tail dose.** Not monotonic: half tail ranked below plain and was confused with plain blind. Single sitting, small cups (~45 g) - a lead-strength result.
+- **Temperature.** One open-eyes pair. Reversal by stage, consistent with the operator's stated 50-55°C window: room bypass lands there at first sip, hot bypass arrives there 3-5 min later.
+
+### Final output
+
+**Recommended dilution, as a lived procedure (pending the legality ruling and the Mexico City delay observation):**
+1. Brew the fixed concentrate (20 g / 110 g, ~2:00). Expect 84-88 g at ~1.9-2.3%.
+2. Leave the bed and filter in place. Pour **~35-40 g of 89°C water** onto the spent bed and press it through into the cup (scaled from the tested 18 g per half-concentrate).
+3. Top with **room-temperature water to 150 g**. Expected ~1.25-1.35% TDS.
+4. Serve for a first sip at once; if the judges' delay turns out to be several minutes, swap the room top-up for hot.
+**Fallback if the second pass is ruled out:** plain bypass to 150 g, room-temperature water for an immediate sip, 89°C for a delayed one.
+*Not tested at full scale: every tail cup in this track was a half or a third of a concentrate. The whole-cup version (step 2 as one ~36 g pass) is an extrapolation.*
+
+### Key findings
+
+1. **H-floor PASS.** The 150 g cup at ~1.26% is coherent and liked warm. Operator read "maybe too much bypass" at warm and cool: the floor sits slightly under his preferred strength. Implication: the base architecture survives the legal floor; no stronger concentrate needed.
+2. **H-tail SUPPORTED, 3 of 3 blind.** Data: brews 3, 4, 5. Implication: the own-tail pass is the track's recommended dilution and the first candidate for the base recipe - conditional on legality.
+3. **The effect is not strength.** Data: brew 4 (tail 1.35 vs plain 1.47, tail preferred). Implication: equal-strength matching is not what drives the result; composition is.
+4. **Half tail < plain.** Data: brew 5. Implication: do not pursue blends of tail and plain water; it is all or nothing on current evidence.
+5. **H-temp is delay-conditional.** Data: brew 2, operator synthesis repeated at three sittings. Implication: Track 4 (serving temperature) should be framed around target temperature at the judges' first sip, with delay as the input.
+6. **Plain tap bypass flattens the finish.** Operator-attributed in brews 1, 3, 4. Implication for Track 5 (water): bypass water composition may matter as much as brew water; the rules forbid adding minerals to the cup but allow own neutral water.
+7. **Concentrate strength varies 1.92-2.31% on an unchanged recipe.** Implication: the per-brew concentrate read stays mandatory; a competition routine without a refractometer needs a weight-only dilution rule and will land ±0.1.
+
+### Substrate edit specifications for compile session
+
+DO NOT execute these edits in this session - the compile session integrates substrate.
+
+**Cluster doc edits**
+1. `docs/skills/brewing-assistant/cluster/aeropress-immersion-press.md` - in the RP10 / competition section added by the Track 2 fold: add Track 3 results. (a) Floor-legal strength T\* = 1.26% ±0.1 at 150 g, tasted and passed. (b) Second pass of 89°C water through the spent bed preferred over plain bypass 3 of 3 blind, tagged "legality OPEN - not a routine candidate until ruled." (c) Half-tail blend not supported. Source: findings 1, 2, 4. Rationale: the card is where the next brew session reads the competition recipe.
+2. `docs/skills/research-coordinator/cluster/roadmap.md` - RP10 block: mark Track 3 CLOSED 2026-11-30; record H-staged as not run; set Track 4's opening question to "target temperature at the judges' first sip, given the observed delay"; add the open ruling request. Source: findings 2, 5; audit items T3-AI-8, -14.
+3. `docs/skills/research-coordinator/cluster/calibration-arc.md` - candidate additions, subject to the process-retro ratification gate: the one-sweep water-table rule (lesson N3) and the cup-vial temperature caution (lesson N5).
+4. `docs/research-projects/wac-prep-t1-rules-and-corpus.md` § D6 Mexico City capture sheet - promote "time from press to judges' first sip" to the top item and add "does any competitor run water through the pressed bed, and does a judge or official react." Source: findings 2, 5. Time-sensitive: the event is 2026-12-06.
+
+**Inventory**
+5. `docs/brewing/freezer-stock.md` - Picolot S203 Agricola entry: 10 vials counted at Step 0 (not 8); 5 brews × 20 g used; **50 g remains (2 full vials + partials)**. Operator to confirm the physical vial state.
+
+**No registry edits. No ADR work. No canon or grilling-queue changes from this track.**
+
+### New lessons captured (numbers provisional; Coordinator canonicalizes)
+
+| # | Lesson | Substrate implication |
+|---|---|---|
+| RP10-T3-N1 | When the variable is temperature, a blind shuffle is void, not partial. Design the pair as open-eyes and say so up front | Protocol template: drop the shuffle step on temperature arms |
+| RP10-T3-N2 | A hypothesis about bypass temperature is really about cup temperature at first sip; without the service delay it cannot be answered at the bench | Track 4 framing |
+| RP10-T3-N3 | Issue water plans as one table (cup × portion × grams × temperature) after a single concentrate read; pour in one sweep; all cup TDS at the end. Prose plans and read-compute-pour loops both failed | calibration-arc candidate |
+| RP10-T3-N4 | A dilution miss can be a free control: brew 4's off-target strengths put the preferred cup on the weaker side and removed the strength explanation | Record post-hoc TDS always, even when off target |
+| RP10-T3-N5 | Cooled-vial discipline applies to the diluted cup as much as the concentrate; warm cup vials read ~0.1 high | calibration-arc candidate |
+| RP10-T3-N6 | The office bench reliably returns ~3 numbers per brew. Sheets asking for more lose the extras silently | Recording-sheet design: mark 3 fields mandatory, the rest optional |
+| RP10-T3-N7 | An operator's unprompted, repeated lean (three mentions of the spent-bed water before it was tested) was the best predictor on the track; the Assistant's prediction was wrong | Sealed-prediction practice: log operator leans as predictions when voiced |
+| RP10-T3-N8 | An on-the-fly blend at the bench is a lead, not data; the proper three-way reversed it | Keep "lead, not data" tagging |
+
+### Audit items queued
+
+| # | Item | Status |
+|---|---|---|
+| T3-AI-1 | Per-vial scale weights | Closed - doses scale-built to 20.0 g; per-vial weights waived by operator |
+| T3-AI-3 | Measured vs arithmetic T\* | Resolved - T\* 1.26 stands; see AI-13 |
+| T3-AI-4/5 | Grind time through the CremaLoop feeder | Open → Track 7. Never timed. A single-bean feeder inside a 5:00 clock is a real risk |
+| T3-AI-6 | Halves must be weighed | Partly honored (brew 3 only reported); stands as a rule |
+| T3-AI-7 | Zero blindness on H-temp | Logged; see lesson N1 |
+| T3-AI-8 | Service-to-sip delay | Open → Mexico City observation, then Track 4 |
+| T3-AI-9 | Own-tail at T\* | Resolved - holds near T\* (brews 4, 5) |
+| T3-AI-10 | Bed-pass liquid weight and TDS | Open - derived 0.4-0.6%, never measured |
+| T3-AI-11 | Partial-tail blend | Closed negative (brew 5) |
+| T3-AI-12 | Water plans as tables | Resolved in practice from brew 4 |
+| T3-AI-13 | Cup reads ±0.1 around target | Open - read cups at a controlled temperature in Track 4 |
+| T3-AI-14 | Second-pass legality | Open - recommend the operator email hello@aero.press: "may hot water be pressed through the already-pressed coffee bed, into the judging vessel, inside the five minutes?" Operator decides whether to send |
+| T3-AI-15 | Sitting 3 parked by operator | Queued for Coordinator ratification (exit condition depends on it) |
+| T3-AI-16 | Whole-cup own-tail never brewed | Open - first brew of any follow-up should be the full 150 g version |
+
+### Open data items
+
+- H-staged: not run.
+- H-temp: one open-eyes pair, unweighed halves; no replicate.
+- Own-tail at full 150 g scale: not run (AI-16).
+- Bed-pass liquid: no direct weight or TDS (AI-10).
+- Own-tail generality: one coffee (Panama Gesha natural), plain tap, no Apax. The "plain water flattens" reading may be a tap-water effect.
+- Grind time and total elapsed for Track 7: only press timing (65 s; ~2:05 total brew) captured.
+- 50 g of coffee unspent - enough for two follow-up brews on the same lot.
+
+### Recap map
+
+- **Integrate first:** D6 capture-sheet edit (spec 4) - the event is 6 days out. Then the roadmap close-out (spec 2).
+- **Integrate with the fold:** AeroPress card (spec 1), freezer stock (spec 5).
+- **Defer to process retro:** calibration-arc candidates (spec 3), lessons N3, N5, N6.
+- **Escalate to the operator:** the ruling email (AI-14); ratifying the sitting-3 park (AI-15); whether the two spare doses buy a whole-cup own-tail brew before Track 4.
+
+### What Track 4 should start from
+
+Best dilution: full own-tail pass plus room-temperature top-up, which lands the cup in the operator's 50-55°C window at first sip by feel. A cooler bypass already does the cooling job for an immediate sip; no chilling tool was needed. Whether any active cooling or a hotter top-up is wanted depends entirely on the observed judging delay.
+
+### Protocol-execution friction
+
+See § Friction above (F-1 through F-6). Headlines for the retro: the recording sheet is too long for the office bench (F-1); staged reads did not survive (F-6); table-not-prose water plans (F-3, F-4).
+
+### TERMINATION DECLARATION
+
+**This Research Assistant session is TERMINATED as of this brief.** Execution is complete (5 brews, sittings 1, 2, 4, 5, 6; sitting 3 parked). No substrate edits were made: no registry files, no cluster docs, no ADRs, no roadmap, no freezer-stock, no MCP writes, no `push_brew`, no PR, no merge. The only commits are archive-persist commits of this protocol doc on the session branch. Substrate integration belongs to the compile/Execution session, working from § Substrate edit specifications. This session takes no further action.
