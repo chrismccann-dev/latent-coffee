@@ -131,6 +131,17 @@ On the sheet (visual appeal /3, accuracy x4 /12, taste experience x3 /18 = /33) 
 
 No tactile score - pure taste accuracy + WIP + taste experience. Protocol: competitor gives ~3 descriptors, serves; absent other instructions, pick it up immediately, 2 sips total.
 
+**Hard rules (notebook capture - the tactical legality checklist):**
+- Must be **liquid** and drinkable by the judges.
+- Must contain **at least 1 espresso shot**; if batched, the batch needs **4 shots - one per judge**.
+- Must be **constructed during the performance**.
+- Must have a **dominant espresso flavor** (this factors into taste experience, not just legality).
+- Can be served at **any temperature**.
+- **No alcohol** - including tinctures and extracts, which cannot use alcohol.
+- Flavors must be **transformative, not ingredient-dominant**: if lime juice goes in, it can't just taste like lime juice.
+- Ingredients need some **connection to the coffee chosen** (and the overall presentation) and a reason for being picked.
+- Default judging: 2 sips immediately when served.
+
 **Accuracy:** same check/squiggle/X method as espresso.
 
 **Well Explained, Introduced, and Prepared ("WIP") - the big point-bleeder.** Three strands:
@@ -140,7 +151,7 @@ No tactile score - pure taste accuracy + WIP + taste experience. Protocol: compe
 
 Competitors routinely rushed the component breakdown, and this is where the field bled the most points.
 
-**Taste experience:** same ASB-style capture; 0-6. Additional lens: the signature must stay **coffee-forward** - if sugar and additions bury the coffee, this is where you deduct.
+**Taste experience:** same ASB-style capture; 0-6. Scoring levers: **transformation scores higher; tasting the raw components scores lower; unbalanced scores lower; not espresso-forward scores lower.** If sugar and additions bury the coffee, this is where you deduct.
 
 **The drawing box:** sketch the actual beverage. Purely a memory-jog for yourself if someone asks about your sheet months later.
 
@@ -183,5 +194,5 @@ A coherence check, not a fresh opinion: roughly the weighted average of everythi
 - [x] Part II (Milk Beverage) - resolved: not run at qualifiers; it's a NEW course at Nationals.
 - [x] Black & White judge: Daniel Moore.
 - [x] Real worked ASB examples - blue-sheet worked example + world-judge narration captured above.
-- [ ] **Learn the milk-course judging protocol before Nationals** (visual appeal criteria, drinking protocol, what the 0-3 visual scale anchors on) - the one genuinely new surface.
+- [ ] **Learn + practice the milk-course judging protocol before Nationals** (visual appeal criteria, drinking protocol, what the 0-3 visual scale anchors on) - the one genuinely new surface, and it needs hands-on practice, not just reading. Entry point: a Claude Code session that pulls the official USBC milk-course rules + scoresheet section and builds a one-page milk-course primer in the same ASB/WTF style as this doc, then practice reps against it before calibration day.
 - [ ] Pre-Nationals review pass (January 2027): re-read this doc + sheet photos before the judges' calibration day.
