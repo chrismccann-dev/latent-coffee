@@ -5,6 +5,8 @@
 
 Tick, time, or note. A phone stopwatch and the notes app are enough.
 
+**Pre-read:** [wac-2026-world-final-rules-and-resources.md](wac-2026-world-final-rules-and-resources.md) (captured 2026-12-01 from the official competitor pages) - schedule, 2026 equipment overrides (Comandante-only, Varia Aura kettle, AeroPress Clear provided), the 20g dose clarification, and written confirmation that all grinding happens inside the 5:00. The bed-second-pass legality question (item 2 below) is still unanswered in writing.
+
 ## TOP THREE - these decide the recipe (get these even if nothing else)
 
 **1. Press-to-sip delay. Time it on several heats.**
