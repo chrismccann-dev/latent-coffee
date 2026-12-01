@@ -2,17 +2,20 @@
 
 Judge-side knowledge capture. Distinct from the competitor-side WBC archivist clusters (Brewers-Cup-focused): this is Chris's seat as a sensory judge in the US **Barista** competition.
 
-**Status:** Living doc. Captured 2026-11-30 from a fresh-memory recount after the West qualifiers; re-read before Nationals (January 2027).
+**Status:** Living doc. Captured 2026-11-30 from a fresh-memory recount after the West qualifiers; second pass same day folded in the real calibration sheets + notes (photos archived in [sheets/](docs/judging/sheets/)). Re-read before Nationals (January 2027).
+
+**Format note:** the West qualifiers ran **espresso + signature only, 10 minutes total** - no milk course. **US Nationals adds the milk beverage course and runs 15 minutes total.** The milk course will be new territory - prep it before January.
 
 ## Credential arc
 
 - Judged the [2027 US Barista Qualifiers - West](https://www.eventbrite.com/e/2027-us-barista-qualifiers-west-tickets-1999306817511) as a **non-scoring judge**.
 - Performed well enough to be **invited to judge US Nationals for 2027 (January)**.
 - Calibration anchor from attending World of Coffee Panama / the World Barista Championship live - the world-level winners are the mental benchmark the US sheets are scored against.
+- **Judge feedback form** (Sensory Judge Feedback Form, judges get scored too - during Calibration Day and again at end of Semi-Finals): Chris started at 1s across the board and finished mostly 2s on Application of Sensory Skills (one 3: tasting flights without a break) and 3s on Skills on Stage, Deliberation, and Engagement. Head judge (Max Calhoun) context: most judges go 1 → 2 their first time, rarely a 3. Written feedback: "Always great in calibration. Keep it up!", "Great stage presence!", "Hope to judge with you again!" Photos: [sheets/judge-feedback-form-front.jpg](docs/judging/sheets/judge-feedback-form-front.jpg) + [back](docs/judging/sheets/judge-feedback-form-back.jpg). JOL partner: Joshua Eders.
 
 ## The sensory scoresheet (WBC Sensory Scoresheet, /154)
 
-Reference images saved in this doc's folder context; the version walked through below was found online and matches the sheet used **except possibly Part IV** (open question below). Photos of the real used sheets may follow.
+Confirmed against the real sheets (scored competition sheets are turned in - you don't keep them - but the calibration sheets came home; photos in [sheets/](docs/judging/sheets/)). The found-online version matches except Part IV's third row, which on the real sheet is **"Coffee Knowledge / Use of Equipment & Space"** rather than "Professionalism".
 
 ### Shape and weights
 
@@ -32,7 +35,7 @@ Reference images saved in this doc's folder context; the version walked through 
 | | Taste Experience | 0-6 | x3 | /18 |
 | IV - Barista Evaluation (30) | Attention to Details / All Accessories Available | 0-3 | x2 | /6 |
 | | Presentation | 0-6 | x3 | /18 |
-| | Professionalism (incl. coffee knowledge) | 0-3 | x2 | /6 |
+| | Coffee Knowledge / Use of Equipment & Space | 0-3 | x2 | /6 |
 | V - Total Impression (12) | Total Impression | 0-6 | x2 | /12 |
 | | **Sensory Score total** | | | **/154** |
 
@@ -68,7 +71,7 @@ Scratch-note zone. Jot the coffee/farm/process, the central theme the competitor
 
 ### The three-column note layout (the core method)
 
-Learned from the head judges - notably Rich (judged Worlds) and the judge from Black & White Coffee Roasters (name TBD). Split each Descriptors/Experience area into thirds:
+Learned from the head judges - notably Rich (judged Worlds) and Daniel Moore of Black & White Coffee Roasters ([Instagram](https://www.instagram.com/m00rsie/) / [LinkedIn](https://www.linkedin.com/in/daniel-moore-056793156/)). Split each Descriptors/Experience area into thirds:
 
 1. **Left - what the competitor said.** Their exact taste descriptors (usually 3, e.g. "lime, orange, hint of dark chocolate on the finish") and tactile descriptors (weight / texture / finish, e.g. "medium weight, silky texture, long smooth finish"). Capture their specific words while they talk.
 2. **Middle - your experience, in shorthand.** The ASB / WTF acronyms plus tiny inflection graphs (see below). No full sentences - just enough fragments to reconstruct and defend the score later.
@@ -79,15 +82,29 @@ Learned from the head judges - notably Rich (judged Worlds) and the judge from B
 **Taste = A-S-B:** Acidity, Sweetness, Bitterness. For each, note:
 - **Journey:** a small inflection graph over the shot - did it start low and ramp, stay elevated, decay, hold through the finish?
 - **Intensity** and **quality**.
-- **Reminds-me-of:** a flavor anchor word.
-- One head judge used a literal grid: rows acidity/sweetness/bitterness x columns intensity / quality / journey (+ one more).
+- **Reminds-me-of:** a flavor anchor word. (Bitterness: pay special attention to the finish.)
+- Daniel Moore's literal 3x4 grid ([photo](docs/judging/sheets/asb-3x4-grid.jpg)): rows sweetness / acidity / bitterness x columns **intensity / quality / harmony (balance) / journey (over time)**. You don't have to draw the grid every time - it's a prompt for putting words-over-time on YOUR experience, kept distinct from what the competitor said.
 
-Worked examples (invented, illustrative):
-- Acidity: "intense tartness that ramped through the whole shot and held through the finish; reminded me of cranberry; high quality."
-- Sweetness: "low persistent sweetness throughout; reminded me of coconut milk."
-- Bitterness: "overall low with a slight ramp at the tail; milk chocolate; pleasant drying finish." (Bitterness: pay special attention to the finish.)
+Composed example sentence from the grid (real, from the blue-sheet shot below): "I experienced an upfront puckering acidity that hit me immediately and stayed elevated throughout the whole shot, that tasted like sour patch kids - one of the flavor notes the barista called - of high quality, but it dominated the shot, so it sat off-balance against the sweetness and bitterness in the cup."
 
 **Tactile = W-T-F:** Weight (light / medium / heavy / syrupy), Texture (silky, smooth, syrupy...), Finish (long drying, long tea-like, short pleasant...).
+
+### Worked example - day-2 calibration espresso (the blue sheet)
+
+The most representative real capture ([photo](docs/judging/sheets/calib-day2-blue-sheet-notes.jpg)):
+
+**Competitor's calls vs Chris's accuracy marks:**
+- Taste: sour patch kids (got it) · amaro (got it) · baker's chocolate (somewhat)
+- Tactile: medium (marked "somewhat" live, but the notes support "got it") · coating (got it) · tacky drying finish (didn't know "tacky" in this context, but got the drying finish)
+
+**Chris's experience:**
+- Taste: high acidity throughout the shot · medium-high sweetness throughout · low bitterness that ramped at the finish
+- Tactile: medium weight · coating texture · dry bitter finish
+- Self-notes: "puckering acidity that hit me immediately; pretty sweet herbal note throughout; low bitterness that ramps at the finish; shot felt a bit unbalanced."
+- Plus a **melon candy** note that wasn't represented in the competitor's flavor calls - experience capture includes what you taste that they didn't claim.
+
+**A world judge's narration of the same shot** (the register to aim for):
+"Started with high acidity, resembling cherries. High sweetness throughout, reminded me of Starburst. The acidity ramped up, dominating my experience. Bitterness that reminded me of milk chocolate. Medium weight, short clean finish resembling tea."
 
 ### Accuracy scoring mechanics
 
@@ -108,7 +125,7 @@ The iron rule: **you cannot leave the table until every box has a score.** Short
 
 ### Part II - Milk Beverage
 
-On the sheet (visual appeal /3, accuracy x4 /12, taste experience x3 /18 = /33) but **not yet recounted** - fill in at next capture pass.
+On the sheet (visual appeal /3, accuracy x4 /12, taste experience x3 /18 = /33) but **not run at the West qualifiers** - that event was espresso + signature only, 10 minutes. **Nationals adds this course (and extends to 15 minutes), so it will be brand new** - learn the milk-course judging protocol before January. One calibration-sheet annotation to carry: "0 = nothing is provided to you, or provided after time."
 
 ### Part III - Signature Beverage
 
@@ -129,15 +146,15 @@ Competitors routinely rushed the component breakdown, and this is where the fiel
 
 ### Part IV - Barista Evaluation
 
-(Chris has open questions on whether the found sheet's Part IV exactly matches the real one - verify against the real sheet photos.)
+Real-sheet row names confirmed ([rubric annotations photo](docs/judging/sheets/calib-rubric-annotations.jpg)): Attention to Details/All Accessories Available · Presentation · Coffee Knowledge/Use of Equipment & Space.
 
-- **Attention to Details / Accessories:** look for **water, napkin, spoon** (shorthand "WNS" + check marks) and proper service setting. Bias: give 3 unless something egregious. Technical execution is a different judge's sheet - not yours.
-- **Presentation - the trickiest and the real differentiator.** The central theme: do the coffee choices feed the theme? Is the theme related to the specialty coffee industry, unique, pushing the industry forward? Do espresso AND signature tie back to it? Did the competitor convey it (not just serve drinks)? 0-6, world-benchmarked - even world winners often don't score 6 here, so the local field mostly sat 1-4, with 3 roughly the average.
-- **Professionalism / coffee knowledge:** did the barista understand their coffee (variety, farm, producer) and explain what they were doing. Another bias-to-3 freebie absent something egregious.
+- **Attention to Details / Accessories:** look for **water, napkin, spoon** (shorthand "WNS" + check marks), all pieces in order, functional cup, proper service setting. Bias: give 3 unless something egregious. Technical execution is a different judge's sheet - not yours.
+- **Presentation - the trickiest and the real differentiator.** Calibration shorthand: presentation skill, concept, originality, customer service, pacing, clear and concise timing. The central theme: do the coffee choices feed the theme? Is the theme related to the specialty coffee industry, unique, pushing the industry forward? Do espresso AND signature tie back to it? Did the competitor convey it (not just serve drinks)? 0-6, world-benchmarked - even world winners often don't score 6 here, so the local field mostly sat 1-4, with 3 roughly the average.
+- **Coffee Knowledge / Use of Equipment & Space:** did the barista understand their coffee (variety, farm, producer), their technique and preparation, and explain what they were doing - calibration shorthand adds "beyond beverage (raising impact)". Another bias-to-3 freebie absent something egregious.
 
 ### Part V - Total Impression
 
-A coherence check, not a fresh opinion: roughly the weighted average of everything else. Mostly-2s-and-3s cannot end in "extraordinary." Half points allowed. Its notes field is the catch-all long-form summation - overall impression, what could improve.
+A coherence check, not a fresh opinion: roughly the weighted average of everything else. Calibration shorthand prompts: can you capsule the impression - did it inspire? unique? new thoughts? thoughtful? Mostly-2s-and-3s cannot end in "extraordinary." Half points allowed. Its notes field is the catch-all long-form summation - overall impression, what could improve.
 
 **Totaling:** judges never sum the sheet - dedicated scorers do. Your job ends at scores-in-boxes before deliberation.
 
@@ -162,8 +179,9 @@ A coherence check, not a fresh opinion: roughly the weighted average of everythi
 
 ## Open items
 
-- [ ] Photograph and attach the REAL scoresheets used at West (incl. scratch notes if kept) - verify Part IV structure against the found-online version above.
-- [ ] Recount Part II (Milk Beverage) judging - not covered in the first capture pass.
-- [ ] Name of the Black & White Coffee Roasters head judge.
-- [ ] Pull up the real worked examples of acidity/sweetness/bitterness sentences (current ones are invented).
-- [ ] Pre-Nationals review pass (January 2027): re-read this doc + real sheets before the judges' calibration day.
+- [x] Real sheet photos - calibration sheets archived in [sheets/](docs/judging/sheets/) (scored competition sheets are turned in and not kept). Part IV structure verified.
+- [x] Part II (Milk Beverage) - resolved: not run at qualifiers; it's a NEW course at Nationals.
+- [x] Black & White judge: Daniel Moore.
+- [x] Real worked ASB examples - blue-sheet worked example + world-judge narration captured above.
+- [ ] **Learn the milk-course judging protocol before Nationals** (visual appeal criteria, drinking protocol, what the 0-3 visual scale anchors on) - the one genuinely new surface.
+- [ ] Pre-Nationals review pass (January 2027): re-read this doc + sheet photos before the judges' calibration day.
