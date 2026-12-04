@@ -1,6 +1,6 @@
 # Roasting Brief - 96B Liberica Anaerobic (vtn-96b-liberica-an-2026)
 
-**green_bean_id:** `e3811972-bfaf-4b71-91cb-9a2feb8fd73a` · **lot_status:** waiting_for_next_cupping · **Started:** 2026-11-15 · **Roest inventory:** 12498
+**green_bean_id:** `e3811972-bfaf-4b71-91cb-9a2feb8fd73a` · **lot_status:** waiting_for_next_roast · **Started:** 2026-11-15 · **Roest inventory:** 12498
 
 First Liberica in the archive. Species-level exploratory lot with a generous budget (5000 g, about 50 batches at 100 g).
 
@@ -44,14 +44,20 @@ First Liberica in the archive. Species-level exploratory lot with a generous bud
   · fan, RPM, preheat, hopper load, batch size as V1. BEAN_TEMP end condition on all four with clock-time slow rules.
   · read: end temperature, weight loss and total time; crack and colour are soft on this lot.
   · no cup ranking is predicted - V1's predictions were wrong on every slot. The set is only readable if the control cups like 254.
-  · status: **roasted 2026-11-27** (batches 257 / 258 / 259 / 260 = v2a / b / c / d), waiting for the Day-7 cup (2026-12-04). Roast rows and per-slot deltas are on the experiment row.
+  · status: **CLOSED** - roasted 2026-11-27 (batches 257 / 258 / 259 / 260 = v2a / b / c / d), cupped Day 7 (2026-12-04, operator's standard S-Works valve recipe at 93°C). Roast rows, cuppings, deltas and the key insight are on the experiment row.
   · roast-side read: all four ended on their bean-temp trigger; the slow slot did not stall. **The control replicated 254 on the clock exactly**, with about half a point more weight loss - that is the noise floor for this set. **Roast speed moved weight loss at a fixed end temperature**: fast lost nearly a point less than the control, slow half a point more, and colour followed loss in order across all four. So end temperature alone does not fix development on this bean - **weight loss is the better single ruler.**
   · caveats: the slow slot (260) is not a clean speed-only comparison - the operator charged the beans late, with the drum about 5°C cooler than on the other three, so it started with less stored heat (the end itself was on the trigger). It carries two changes at once - lower curve and colder start - and its loss sits close to Batch 255, which cupped past the over wall. The fast slot (259) lands at almost the same loss as the 200°C probe (257) - those two are the interesting pair: same loss, different route.
-  · no cup ranking predicted. Table questions per slot are on the experiment row (`taste_for_*`).
+  · **leading slot: V2A (Batch 257) - best of set, NOT yet the reference.** Tea-light: herbal liqueur, light licorice, the most jackfruit, smooth. Order: 257 clearly first; 259 above 260; the control (258) below 257.
+  · what it proved: (1) **End temperature is the lever and lower is better** - the lightest slot won for the second set running. (2) **The under wall is still not found**: no raw or grassy defect at 200°C. (3) **Speed at a fixed 204°C end did not rescue the cup** - fast was no better than the lighter drop, slow (confounded by the late charge) was the worst. (4) **Weight loss alone does not predict the cup**: 257 and 259 lost almost the same weight and 259 cupped clearly worse - the roast-side "loss is the ruler" read was too strong. (5) A medicinal / herbal thread sits in every slot including the lightest; the operator reads it as the bean. Acidity and sweetness stay low even at the lightest roast.
+  · failed to prove: whether the control replicates 254 in the cup - it read darker and more medicinal than 254's notes, but was not compared directly.
+  · route taken: **A - design V3**, winner at the light edge again.
+- **V3 - PROPOSED 2026-12-04, awaiting operator ratification.** One axis: end temperature below 200°C on the unchanged V1 curve, with a re-roasted 257 as the control. Aim: find the under wall and see whether anything lighter beats 257. Speed stays parked until the end temperature is fixed.
 
 ## Current state + next step
 
-V2 is roasted and resting. **Next action: Chris cups all four at Day 7 (2026-12-04)** on the house style, tasting the control (258) first against his memory of 254, then dictates here; the Coordinator records the cuppings and routes. Roast and cupping logging on this lot has run in the Coordinator thread at the operator's request.
+V2 is closed with 257 leading. **Next action: operator ratifies or redirects the V3 proposal** (lighter end-temperature ladder with a 257 control); the Coordinator then stages it.
+
+**Operator reframe of the lot goal (2026-12-04), LOT-SCOPED.** On this bean the aim is the reverse of the usual one: roast as light as possible to keep what acidity and sweetness there is while *hiding* the bean's inherent licorice / medicinal character, where every other lot tries to reveal the bean. The operator explicitly does not want lessons from this lot applied to any other coffee. At close-out, write the learnings as lot-only and do not propose cross-coffee pattern changes from them.
 
 Forks closed by the operator at V2 design: four slots with a re-roasted control; speed via a whole-curve shift of 6°C either way; lighter probe at 200°C.
 
