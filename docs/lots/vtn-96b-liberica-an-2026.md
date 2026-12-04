@@ -51,11 +51,15 @@ First Liberica in the archive. Species-level exploratory lot with a generous bud
   · what it proved: (1) **End temperature is the lever and lower is better** - the lightest slot won for the second set running. (2) **The under wall is still not found**: no raw or grassy defect at 200°C. (3) **Speed at a fixed 204°C end did not rescue the cup** - fast was no better than the lighter drop, slow (confounded by the late charge) was the worst. (4) **Weight loss alone does not predict the cup**: 257 and 259 lost almost the same weight and 259 cupped clearly worse - the roast-side "loss is the ruler" read was too strong. (5) A medicinal / herbal thread sits in every slot including the lightest; the operator reads it as the bean. Acidity and sweetness stay low even at the lightest roast.
   · failed to prove: whether the control replicates 254 in the cup - it read darker and more medicinal than 254's notes, but was not compared directly.
   · route taken: **A - design V3**, winner at the light edge again.
-- **V3 - PROPOSED 2026-12-04, awaiting operator ratification.** One axis: end temperature below 200°C on the unchanged V1 curve, with a re-roasted 257 as the control. Aim: find the under wall and see whether anything lighter beats 257. Speed stays parked until the end temperature is fixed.
+- **V3 - STAGED 2026-12-04** (operator ratified as proposed). Experiment `VTN-96B-LIBERICA-AN-2026-V3` (pk `2afafb31-619a-48e9-b60b-a04a924e1acf`); recipes v3a-d (`b1fc34a9` / `719c90a8` / `78d293e8` / `ea9b0533`); Roest profiles **649677 / 649678 / 649679 / 649680** ("Liberica 96B - v3a/b/c/d"). Numbers live in those rows.
+  · design intent: **one axis - end temperature below 200°C** on the unchanged V1 curve, wide 4°C steps, to find the under wall and see whether anything lighter beats 257. v3a is the far-light slot and is expected to be past the wall; v3d re-roasts 257 as the control.
+  · speed stays parked until the end temperature is fixed (only tested at 204°C so far).
+  · no cup ranking predicted. Read on end temperature, total time and weight loss; crack and colour are soft.
+  · status: designed, waiting for roast.
 
 ## Current state + next step
 
-V2 is closed with 257 leading. **Next action: operator ratifies or redirects the V3 proposal** (lighter end-temperature ladder with a 257 control); the Coordinator then stages it.
+V3 is staged and the lot is waiting for roast. **Next action: Chris roasts v3a-d** (charging at the normal drum temperature), pastes the four Roest log links, cups at Day 7, and the Coordinator routes.
 
 **Operator reframe of the lot goal (2026-12-04), LOT-SCOPED.** On this bean the aim is the reverse of the usual one: roast as light as possible to keep what acidity and sweetness there is while *hiding* the bean's inherent licorice / medicinal character, where every other lot tries to reveal the bean. The operator explicitly does not want lessons from this lot applied to any other coffee. At close-out, write the learnings as lot-only and do not propose cross-coffee pattern changes from them.
 
