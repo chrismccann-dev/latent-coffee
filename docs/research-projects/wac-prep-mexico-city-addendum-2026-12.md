@@ -127,3 +127,13 @@ Paste-ready. The Coordinator does not apply these.
 3. **Method card** `docs/skills/brewing-assistant/cluster/aeropress-immersion-press.md`: one line under the RP10 block - competition cups are tasted 70-200 s after they are finished, across 3-4 sips (N = 2 heats, Mexico City 2026), pointing at the new reference doc.
 4. **Do not** edit the Track 1 archive, the calibration-arc doc, or grilling-queue item 58.
 5. Commit, PR, merge; report the PR URL and main SHA back to the Coordinator.
+
+## Operator follow-up, 2026-12-07 (after reading this addendum)
+
+First-hand, from the event and from talking with one of the World Final head judges (a friend of the operator):
+
+- **Enforcement was light.** No technical judges, no scoresheets, little commentary on technique. What was actually checked: a 10-second countdown then the 5:00 clock; no grinding and no heating water before the clock started; all coffee in the serving cup at 5:00 or the cup is not judged; any cup with coffee in it went to the judges.
+- **Three judges.** They sip several times without discussion and point at once. Three or two votes for one cup wins. A three-way split goes to the head organiser, who sips the three cups and picks.
+- **"No heating water before the clock"** differs from the written 2026 rules capture, which says water may be pre-heated backstage. Unreconciled. It matters for Track 7: kettle time to 89°C may sit inside the five minutes.
+- **Second pass through the bed - operator's decision:** treat it as usable if it fits inside the five minutes. Coordinator's note: this is a read of how the event is enforced, not a written ruling, so the ruling table above stays OPEN; the practical risk is judged low.
+- **Target event is the US national, not the next Worlds.** 2026 US circuit was one open national in Boston (21 Aug, 36 places, first come first served, no regionals), coffee a washed Ethiopian heirloom (Ayla Bombe, Sidamo) roasted by Atomic. The compulsory World Final coffee sold out at the event; none came home. Practice coffees should lean washed and US-roaster light, not Mexican-roast dark.
