@@ -272,6 +272,11 @@ const DOC_CATALOG: CatalogDoc[] = [
     description: 'Use when looking up a specific WBC competitor\'s recipe entry or scanning a strategy family\'s roster — the 154 competitor-by-competitor recipe rows (2022-2026) grouped by strategy family, each row giving year / competitor / placement / coffee + producer / brewer / sub-strategy + secondary tag + extraction intent. The strategy distribution, findings, and 65 subtype definitions live in the parent wbc-recipes.md. Split out 2026-06-29 (Pattern J post-tripwire prune) when the combined archive crossed the 60 KB single-doc cap after the 2026 drop added 52 routines.',
   },
   {
+    uri: 'docs://skills/wbc-brewing-archivist/cluster/wac-reference.md',
+    title: 'WBC Brewing Archivist — WAC Reference (rules + podium corpus + coffee census)',
+    description: 'Use when looking up World AeroPress Championship (WAC) competition facts — the verified 2026 rules sheet (20 g cap / 150 g floor / Original-Clear only / minerals pre-dissolved only), the 2026 World Final equipment overrides (Comandante-only, venue Clear, Varia Aura) + Rule Clarification 1 (sieving subtractive from a ≤20 g dose), the open-rulings table (second pass / chilling ball / split mineral profiles), the World Final podium recipe corpus 2022-2025 + 2026 podium names and Kato routine, the compulsory-coffee census (washed 9 of 11, none anaerobic), and the Mexico City judging-window + stage-timing observations (cups tasted 70-200 s after finish, N=2 heats). Folded 2026-12-07 from RP10 Track 1 + the Mexico City December addendum. The WBC side lives in the sibling wbc-reference.md.',
+  },
+  {
     uri: 'docs://skills/wbc-brewing-archivist/cluster/per-strategy/suppression.md',
     title: 'WBC Brewing Archivist — Per-Strategy: Suppression',
     description: 'Use when looking for WBC competitor recipes that match Latent\'s Suppression strategy (coarse + low-temp + low-agitation; co-ferment hold-back). Placeholder content today; populate as Chris\'s Suppression corpus crystallizes.',
