@@ -1,7 +1,7 @@
 # RP10 - Mexico City World Final 2026: December addendum
 
 **Written:** 2026-12-07 by the RP10 Research Coordinator. **Event:** World AeroPress Championship Final, Sun 2026-12-06, Frontón Bucareli, Mexico City. The operator attended in person.
-**Reads against:** the [capture sheet](docs/research-projects/wac-prep-mexico-city-capture-sheet.md), the [Track 1 rules sheet and corpus](docs/research-projects/wac-prep-t1-rules-and-corpus.md), and the [Track 3 archive](docs/research-projects/wac-prep-t3-dilution-types.md).
+**Reads against:** the [capture sheet](docs/research-projects/wac-prep-mexico-city-capture-sheet.md), the [Track 1 rules sheet and corpus](docs/research-projects/wac-prep-t1-rules-and-corpus.md), the [Track 3 archive](docs/research-projects/wac-prep-t3-dilution-types.md), and the [official 2026 World Final rules capture](docs/research-projects/wac-2026-world-final-rules-and-resources.md) (2026-12-01).
 
 ## Sources and how far to trust each
 
@@ -34,7 +34,7 @@ The operator supplied eight files, compiled in another system from his handwritt
 - So the cup is tasted from roughly **70 s to 200 s after it is finished**, across 3-4 sips, not once.
 - Most competitors finished about 10 s before the clock ran out, and pressing generally started near 4:00 elapsed. Press end to first sip is therefore about 1.5-2.5 minutes, and press end to last sip about 3-4.5 minutes.
 - **Read against Track 3:** T3 found room-temperature top-up wins at an immediate first sip and hot top-up wins after 3-5 minutes. The judging window starts between those two points and ends inside the second. Neither T3 answer transfers as-is. The whole window has to be tasted directly.
-- Not captured: what the judges drank from (the competitor's own cup or an issued one), whether cups sat covered, the number of judges per heat, and whether "cup done" was timed from each competitor's finish or from the clock.
+- The written rules say judges taste from identical vessels and point on three. Not captured on the day: what that vessel was, whether cups sat covered, and whether "cup done" was timed from each competitor's finish or from the clock.
 
 ### 2. Water through the pressed bed - NOT OBSERVED
 
@@ -52,7 +52,7 @@ Nobody was seen doing it, and no official was asked. Mousa's video shows two pre
 
 - Grinding was by hand and "slow and methodical" for nearly everyone. Kato hand-ground for about 95 s.
 - First water to finished cup is therefore **about 2:20-2:50**. The locked Track 2 recipe (about 2:00 first water to end of press) fits with room for one dilution step. A second pass through the bed adds a fill and a press on top of that and has not been timed.
-- Not captured: whether the grinder was mandated (Comandante was a stage sponsor) or whether anyone used an electric grinder. This matters because all RP10 work so far has used the EG-1.
+- The written World Final rules explain what was seen: **Comandante hand grinders only**, grinder empty when the timer starts, a venue-provided AeroPress Clear, and a Varia Aura kettle. No preheating of brewer or cups before the clock. National hosts may set different kettle, scale and grinder rules, so the 2027 US event is not bound to these, but all RP10 work so far has used the EG-1 and a hand-grind version of the recipe does not exist yet.
 
 ## Compulsory coffee (fills the open row in the Track 1 census)
 
@@ -81,7 +81,7 @@ This is the same architecture as the locked RP10 base: inverted, a concentrate, 
 ## Other things seen in the heats (handwritten notes)
 
 - **Cooling on purpose.** The Czech competitor checked temperature with a thermometer, added bypass to cool, and poured back and forth to cool. One competitor in set 1 also aerated. Competitors are managing the cup's temperature for the judging window, which is the Track 4 question.
-- **Sifting.** One competitor in set 2 and Laos in set 4. Supports keeping Track 6 (the Shimmy sieve). The dose-cap-before-or-after-sieving ruling is still OPEN.
+- **Sifting.** One competitor in set 2 and Laos in set 4. Supports keeping Track 6 (the Shimmy sieve), which the written clarification bounds: sifting may only remove coffee from a dose of 20 g or less, so a sifted brew runs under 20 g.
 - **Blowing off chaff** after grinding: two in set 1, several in set 2. Free, legal, seconds. Candidate add-on for Track 6 or 7.
 - **Stir intensity varied widely.** Brazil and Czech stirred hard; Kato barely stirred.
 - **Melodrip** (Cyprus) and **long brewer preheat** (Costa Rica). Noted, not scheduled.
@@ -97,18 +97,18 @@ This is the same architecture as the locked RP10 base: inverted, a concentrate, 
 
 | Ruling | Before | After |
 |---|---|---|
-| Dose cap measured before or after sieving | OPEN | OPEN (two competitors sifted; nobody asked) |
+| Dose cap measured before or after sieving | OPEN | **RESOLVED in writing** (Rule Clarification 1, 2026-10-26): grind at most 20 g, then sift out. Grinding more and sifting down to 20 g is not allowed. Two competitors sifted on the day |
 | Second pass of water through the pressed bed | OPEN | OPEN |
 | Chilling ball frozen before the clock starts | OPEN | OPEN (none seen) |
 | Different minerals in brew water and bypass water | OPEN | OPEN, leaning legal: Mousa's published water is half mineral-free and half mineralised, mixed in advance |
 
-The email to hello@aero.press is still the route for all four and is still the operator's call.
+The email to hello@aero.press is still the route for the three open ones and is still the operator's call.
 
 ## What changes for RP10
 
 1. **Track 4 gets a concrete target.** Not "temperature at first sip" but "the best cup across three sips at about 75 s, 130 s and 190 s after it is finished". Arms are the top-up choices T3 left open (room, hot, mixed), judged by the whole window.
 2. **Track 4 should run on a washed coffee.** 9 of 11 census coffees are washed. Every RP10 bench result so far is on a honey Gesha and an anaerobic natural.
-3. **Track 7 (the clock) gets its budget:** grind done by 1:30, first water by 2:15, cup done by 4:50. Hand-grinding 20 g is the unknown, and whether an electric grinder is permitted is not established.
+3. **Track 7 (the clock) gets its budget:** grind done by 1:30, first water by 2:15, cup done by 4:50. Hand-grinding 20 g is the unknown. The World Final is Comandante-only; a national host may or may not mandate a grinder.
 4. **The second-pass recipe is at risk on two counts** now: legality (still open) and time (an extra fill and press inside a 2:30 brewing window). It stays a candidate. It should not be the only recipe rehearsed.
 5. **Several recipes, not one.** Kato's advice and the operator's own takeaway point the same way: arrive with a small set of rehearsed variants and pick after tasting the coffee the day before. This shapes phase 2, not phase 1.
 6. **Roast level of the compulsory coffee is a variable we have not practised.** Most RP10 coffees are very light. A medium-light washed coffee belongs in the practice rotation.
@@ -118,7 +118,7 @@ The email to hello@aero.press is still the route for all four and is still the o
 Paste-ready. The Coordinator does not apply these.
 
 1. **Create `docs/skills/wbc-brewing-archivist/cluster/wac-reference.md`** (the fold deferred from Track 1). Contents, copied from the Track 1 doc and this addendum, no new claims:
-   - Rules sheet (Track 1 § D1) and the four OPEN rulings with their post-trip status (table above).
+   - Rules sheet (Track 1 § D1), merged with the 2026 World Final equipment overrides and Rule Clarification 1 from `docs/research-projects/wac-2026-world-final-rules-and-resources.md` §§ 2-4, and the rulings table above.
    - Podium recipe corpus 2022-2025 (Track 1 § D3), plus a 2026 section holding the podium names and Kato's corrected routine, with "recipes not yet published as of 2026-12-07".
    - Compulsory-coffee census (Track 1 § D4) with the 2026 World Final row filled from this addendum, and the summary line changed to washed 9 of 11.
    - A "Judging window and stage timing" section: the two tables under top-three items 1 and 3 above, with N = 2 heats stated.

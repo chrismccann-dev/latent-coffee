@@ -1,6 +1,6 @@
 # WAC 2026 World Final (Mexico City) - official competitor rules + resources capture
 
-*Captured 2026-12-01 from the official competitor-facing pages. Chris attends as a SPECTATOR (not competing this season); this is RP10 reference substrate - pre-reading for the [Mexico City capture sheet](wac-prep-mexico-city-capture-sheet.md) and rules ground truth for Tracks 2-7.*
+*Captured 2026-12-01 from the official competitor-facing pages. Chris attends as a SPECTATOR (not competing this season); this is RP10 reference substrate - pre-reading for the [Mexico City capture sheet](docs/research-projects/wac-prep-mexico-city-capture-sheet.md) and rules ground truth for Tracks 2-7.*
 
 **Sources:**
 - Resources for Competitors page: https://worldaeropresschampionship.com/pages/resources-for-competitors#handbook (fetched 2026-12-01)
