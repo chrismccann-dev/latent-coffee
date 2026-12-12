@@ -76,7 +76,7 @@ No recipes published as of 2026-12-07. Did not advance past the first round (ope
 
 **Kato's routine (corrected notes; visible actions only, no weights or temperatures):** hand-grind 0:00-1:35 · grounds in · plunger in, brewer inverted · small first pour at about 2:05 · main pour at about 2:45 · one short stir of 10-15 s · cap on and flip at about 3:30 · one slow two-handed press of about 35 s · concentrate inspected · one dilution in the serving cup, stirred. Published water: per 250 ml, APAX TONIK 3 drops, JAMM 2, LYLAC 1, KONFLUX 2, mixed in advance.
 
-This is the same architecture as the locked RP10 base: inverted, a concentrate, one slow press, one dilution. It placed second at Worlds. It is one routine, not proof, but it is the first independent sighting of our base recipe's shape on a 2026 podium.
+**CORRECTED 2026-12-11:** the published recipe (below) says Kato brewed **upright with a Flow Control cap**, not inverted. The "corrected" video notes got the orientation wrong, so even that file is only good for timings. What does hold: a concentrate, one slow press of about 40 s, one dilution.
 
 ## Other things seen in the heats (handwritten notes)
 
@@ -138,3 +138,45 @@ First-hand, from the event and from talking with one of the World Final head jud
 - **Backstage, most common prep:** mixing bypass water and kettle water in advance · sorting beans and pre-dosing them into a single-dose vessel (Weber Bean Cellars were the most efficient; some competitors lost time weighing on stage or fumbling beans into the grinder) · a roasting sample tray for holding the grounds and blowing off chaff, which many but not all did. The operator owns Bean Cellars and the trays. Track 7 inputs.
 - **Second pass through the bed - operator's decision:** treat it as usable if it fits inside the five minutes. Coordinator's note: this is a read of how the event is enforced, not a written ruling, so the ruling table above stays OPEN; the practical risk is judged low.
 - **Target event is the US national, not the next Worlds.** 2026 US circuit was one open national in Boston (21 Aug, 36 places, first come first served, no regionals), coffee a washed Ethiopian heirloom (Ayla Bombe, Sidamo) roasted by Atomic. The compulsory World Final coffee sold out at the event; none came home. Practice coffees should lean washed and US-roaster light, not Mexican-roast dark.
+
+## Podium recipes, published 2026-12-11 (official WAC posts, pasted by the operator)
+
+| | 1st - Derlin Roa (Colombia) | 2nd - Akira Kato (US) | 3rd - Douglas Carranza (El Salvador) |
+|---|---|---|---|
+| Position | Upright | Upright | Upright |
+| Cap / filter | Flow Control cap, 1 Sibarist FAST paper | Flow Control cap, 2 papers, unrinsed | Flow Control cap, 2 AeroPress papers |
+| Dose | 19 g | 18 g | 18 g ground, 17.6 g after blowing off chaff |
+| Grinder | Comandante C40, 35 clicks | C40 with Red Clix, 67 clicks | Comandante, Tigershark burrs, Red Clix, 43 clicks |
+| Brew water | 120 g at 90°C (60 + 60) | 150 g (50 g at 70°C bloom, then 100 g at 90°C) | 100 g at 88°C |
+| Water minerals | Mineral-free base remineralised to 56 ppm | about 24 ppm, soft, calcium and bicarbonate leaning | 87 ppm, sulfate and potassium leaning |
+| Agitation | Drip Assist pours; gentle swirl at 1:30 | 10 swirls on the bloom; strong stir NSNS-WEWE at 0:45 | Gentle N-S stir at 0:35, E-W at 0:40 |
+| Press | 1:45, gentle, 10 s | 1:20 to 2:00, very slow, 40 s | 0:55 to 1:05, slow, 10 s |
+| Bypass | 60 g at 70°C | 70°C water up to 150 g total | 75 g at 88°C, already in the pitcher; coffee pressed onto it |
+| Chaff | Removed after grinding | WDT so chaff sits on top | Blown off |
+| Finish | Serve | Swirl carafe 20 s, pour, bypass, **serve at 45-48°C** | Pour into a decanter and aerate, serve |
+| Brew ratio in the chamber | 1 : 6.3 | 1 : 8.3 | 1 : 5.7 |
+
+**Observations (3 recipes):**
+
+1. **All three are concentrate-and-bypass.** None pressed to full volume. The base architecture holds.
+2. **All three brewed upright on a Flow Control cap. None inverted.** Our locked recipe is inverted on the original cap. Unlike 2022-25, where inversion was common, this is 3 of 3.
+3. **None used the full 20 g.** 18, 18 and 19 g.
+4. **Brewing is short:** press finished at 1:55, 2:00 and 1:05 from first water. That matches the 2:20-2:50 the heat notes left after grinding.
+5. **Bypass was warm, not room and not boiling,** in 2 of 3: 70°C. Kato states a serving temperature of **45-48°C**. With the 70-83 s wait, his judges' first sip was probably a few degrees under that. This is the first published target for the Track 4 question. The third recipe used 88°C bypass and then aerated, which also cools.
+6. **Every recipe deals with chaff.**
+7. **Water is low-mineral and mixed in advance:** 24, 56 and 87 ppm.
+8. **Nobody ran a second pass through the bed.** Our second-pass idea stays our own, with no 2026 podium precedent.
+9. Our concentrate (20 g / 110 g, 1 : 5.5) is at the strong end of this range, closest to Carranza.
+
+**What changes for RP10:**
+
+- **Track 4:** unchanged in shape; the mixed build now has an outside reference (Kato's 45-48°C at serve). Protocol updated to use it as the fallback target.
+- **New candidate track: upright on a Flow Control cap vs inverted**, same recipe. Upright removes the flip and matches 3 of 3 podium recipes. Not scheduled until the operator confirms he has or wants the cap.
+- **Track 5 (water):** the podium range is 24-87 ppm, all mixed in advance.
+- **Track 7 (clock):** published brew times confirm a 2:00 brewing budget is normal.
+
+## Fold plan 2 for a fresh execution session (2026 podium recipes)
+
+1. In `docs/skills/wbc-brewing-archivist/cluster/wac-reference.md`: replace the 2026 podium placeholder ("recipes not yet published") with the recipe table and the nine observations above, copied without new claims. **Remove or correct every statement that Kato steeped inverted** (it came from video notes; the published recipe says upright with a Flow Control cap). Add the source-trust line: all five sets of video notes are timing-only.
+2. In `docs/skills/brewing-assistant/cluster/aeropress-immersion-press.md`, RP10 block: one line - 2026 World Final podium was 3 of 3 upright on a Flow Control cap with warm (70-88°C) bypass, one stated serving temperature of 45-48°C; pointer to wac-reference.md.
+3. Run `npm run check:doc-sizes` and `npm run check:doc-links`. Commit, PR, merge; report PR URL and main SHA.
