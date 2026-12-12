@@ -56,7 +56,8 @@ Track 3 left the top-up choice open: room-temperature water won at an immediate 
 ## The window protocol (the track's instrument)
 
 - **t = 0 is "cup done":** the last water is in and the cup has had its one stir.
-- **Sips at t = 75 s, 130 s and 190 s.** One normal sip each. Thermometer reading just before each sip.
+- **Thermometer reading at t = 0**, then **sips at t = 75 s, 130 s and 190 s.** One normal sip each. Thermometer reading just before each sip.
+- **Outside reference:** the 2026 World Final runner-up's published recipe says "serve at 45-48°C", with 70°C bypass water. Record where each build sits against that; do not steer toward it except through the MIX rule.
 - At each sip record: temperature · sweetness · acidity · body · finish/astringency · one line of flavour.
 - After sip 3, the **vote line:** "as a judge who had those three sips, how strongly would I vote for this cup?" (1-5) and which sip was best.
 - One optional context sip at t = 5:00 with a temperature. Not scored.
@@ -118,7 +119,7 @@ The dial-in is a pour-over with Apax-dosed water; this track is the press on pla
 **Split-pair honesty:** a 75 g half cools faster than a 150 g cup. The split sittings answer "which build wins"; the full-cup sittings answer "at what temperature". Report the two separately. Where temperature differs between halves the blind is partial; say so.
 
 **Decision rules (rule first, taste second):**
-- **MIX proportion (after sitting 2):** take the temperature of the best-rated sip across sittings 1 and 2 as the target for sip 1 (t = 75 s). Using the two measured t = 75 s temperatures, choose the hot share of the top-up by straight-line interpolation between them. Round to the nearest 5 g. If the best sips of the two builds are more than 8°C apart, there is no single target: run MIX at half hot, half room, and say H-target is not supported.
+- **MIX proportion (after sitting 2):** take the temperature of the best-rated sip across sittings 1 and 2 as the target for sip 1 (t = 75 s). Using the two measured t = 75 s temperatures, choose the hot share of the top-up by straight-line interpolation between them. Round to the nearest 5 g. If the best sips of the two builds are more than 8°C apart, there is no single target: say H-target is not supported, and aim MIX at the one published reference instead - the 2026 runner-up served at 45-48°C, so target 47°C at t = 0 by the same interpolation on the t = 0 temperatures (take a t = 0 reading on every full cup for this).
 - **"Two best builds" (sitting 4):** rank by vote line; break ties by the sip-1 score.
 - A blind pair that splits by sip → record all three picks; the overall vote decides the carry-forward.
 - A coin-flip → say so; carry forward the simpler build (single water) and tag it unresolved.
